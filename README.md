@@ -34,6 +34,6 @@
   ## 💰 You can help me by Donating
   [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/buymeacoffee.com/jayeshraut) 
 
-<img width="100%" src="https://camo.githubusercontent.com/682ee24d399302ceaaf729bdea6add49142b74d1f21ee784d31be7f129f63792/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d443942454431266865696768743d3132302673656374696f6e3d666f6f746572" alt="footer" data-canonical-src="https://capsule-render.vercel.app/api?type=waving&amp;color=D9BED1&amp;height=120&amp;section=footer" style="max-width: 100%;">
+<img width="100%" src="[https://camo.githubusercontent.com/682ee24d399302ceaaf729bdea6add49142b74d1f21ee784d31be7f129f63792/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d443942454431266865696768743d3132302673656374696f6e3d666f6f746572](https://camo.githubusercontent.com/802b0207f10b96cad3e259976f395aa8d726758536c729bc2a298501b3147558/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d6772616469656e74266865696768743d3132302673656374696f6e3d666f6f746572)" alt="footer" data-canonical-src="https://capsule-render.vercel.app/api?type=waving&amp;color=D9BED1&amp;height=120&amp;section=footer" style="max-width: 100%;">
   
 
